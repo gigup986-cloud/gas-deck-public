@@ -1,0 +1,60 @@
+# Gas Deck — public testing release (curated staging allowlist)
+# Only the Expo frontend and sanitised public documentation are published.
+/*
+
+!.gitignore
+!/README.md
+!/PUBLIC-SETUP.md
+!/Ezekiel-Original-Expo/
+
+# Runtime configuration, credentials and keys (never publish)
+.env
+.env.*
+!Ezekiel-Original-Expo/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cert
+*.crt
+*credential*
+*secret*
+*token*
+*.dump
+*.sql
+*.bak
+*.tar
+*.tar.gz
+*.zip
+
+# Generated output, dependencies, caches and logs
+node_modules/
+.expo/
+dist/
+build/
+coverage/
+.cache/
+.turbo/
+*.tsbuildinfo
+*.log
+npm-debug.*
+yarn-debug.*
+.DS_Store
+Thumbs.db
+
+# Explicitly outside this public release (root-anchored only)
+/Gas-Deck-Backend/
+/gas-deck-web/
+/08-PRODUCTION-PREP/
+/_backups/
+/src/
+/index.html
+/metadata.json
+/package.json
+/server.ts
+/tsconfig.json
+/vite.config.ts
+/.env.example
+
+# Private operational script (contains another owner's repo URL and personal contact)
+/Ezekiel-Original-Expo/scripts/deploy-pages.ps1
